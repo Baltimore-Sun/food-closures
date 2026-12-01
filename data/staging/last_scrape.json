@@ -1,15 +1,36 @@
 {
-  "scraped_at": "2026-11-24T09:59:14-05:00",
+  "scraped_at": "2026-12-01T13:50:35-05:00",
   "mode": "recent",
   "days": 14,
-  "fingerprint": "2ba5a32bd7e915ab605d24b9ddda486c15e4667b43ad760ac343306c455fa316",
+  "fingerprint": "8bb77e62f751c87ed0fff4ea5d1058e500095f4e6155a7254dca4c5a7668c2de",
   "rows": [
+    {
+      "Establishment": "Food City",
+      "Address": "630 N. Franklintown Rd., 21216",
+      "Closure reason": "Rodent infestation, general unsanitary conditions, repeat violations",
+      "Closure date": "11/30/2026",
+      "Date approved to re-open": "None reported yet"
+    },
+    {
+      "Establishment": "Easy Grocery & Tobacco Mart Inc.",
+      "Address": "4328 Erdman Ave., 21213",
+      "Closure reason": "No hot water throughout facility",
+      "Closure date": "11/24/2026",
+      "Date approved to re-open": "11/25/2026"
+    },
+    {
+      "Establishment": "Jersey Mike's",
+      "Address": "301 Mission Blvd., 21230",
+      "Closure reason": "No hot water throughout facility, improper handwashing",
+      "Closure date": "11/24/2026",
+      "Date approved to re-open": "None reported yet"
+    },
     {
       "Establishment": "Capital Lounge",
       "Address": "1531 Pennsylvania Ave., 21217",
       "Closure reason": "Rodent infestation, general unsanitary conditions, repeat violations",
       "Closure date": "11/23/2026",
-      "Date approved to re-open": "None reported yet"
+      "Date approved to re-open": "11/25/2026"
     },
     {
       "Establishment": "Boz's Burger Bistro",
@@ -37,7 +58,7 @@
       "Address": "1215 W. North Ave., 21217",
       "Closure reason": "Rodent infestation, general unsanitary conditions, repeat violations",
       "Closure date": "11/19/2026",
-      "Date approved to re-open": "None reported yet"
+      "Date approved to re-open": "11/24/2026"
     },
     {
       "Establishment": "Super Discount Mart",
@@ -72,27 +93,6 @@
       "Address": "1101 Russell St., 21230",
       "Closure reason": "Operating without a valid license",
       "Closure date": "11/17/2026",
-      "Date approved to re-open": "None reported yet"
-    },
-    {
-      "Establishment": "Clipper Mill Inn",
-      "Address": "1619 Union Ave., 21211",
-      "Closure reason": "Rodent infestation, general unsanitary conditions, repeat violations",
-      "Closure date": "11/16/2026",
-      "Date approved to re-open": "11/20/2026"
-    },
-    {
-      "Establishment": "G & G Supermarket Inc.",
-      "Address": "2344 Annapolis Rd., 21230",
-      "Closure reason": "No hot water throughout facility",
-      "Closure date": "11/16/2026",
-      "Date approved to re-open": "11/17/2026"
-    },
-    {
-      "Establishment": "Piazza 27",
-      "Address": "900 Cathedral St., 21201",
-      "Closure reason": "Operating without a valid license",
-      "Closure date": "11/10/2026",
       "Date approved to re-open": "None reported yet"
     }
   ]
