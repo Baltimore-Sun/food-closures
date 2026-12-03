@@ -14,17 +14,12 @@
 #
 # The next scrape overwrites this file, so publish any edits first.
 #
-# Changes since previous scrape (Nov 24, 2026, 9:59 AM EST): 3 new, 2 updated, 3 aged out.
-#   New: Food City (11/30/2026)
-#   New: Easy Grocery & Tobacco Mart Inc. (11/24/2026)
-#   New: Jersey Mike's (11/24/2026)
-#   Updated: Capital Lounge (11/23/2026) -- Date approved to re-open
-#   Updated: New York Fried Chicken (11/19/2026) -- Date approved to re-open
-#   Aged out: Clipper Mill Inn (11/16/2026)
-#   Aged out: G & G Supermarket Inc. (11/16/2026)
-#   Aged out: Piazza 27 (11/10/2026)
+# Changes since previous scrape (Dec 1, 2026, 1:50 PM EST): 3 aged out.
+#   Aged out: Eastern Pizza (11/18/2026)
+#   Aged out: Drip Kreationz (Illegal Vendor) (11/18/2026)
+#   Aged out: Dunkin Food Truck (11/17/2026)
 #
-# Scrape run: 2026-12-01T13:50:35-05:00
+# Scrape run: 2026-12-03T09:48:24-05:00
 # Source: https://www.baltimorecity.gov/health/our-work/permits-regulations/public-health/recent-food-establishment-closures
 # Mode: recent (days=14)
 
@@ -96,25 +91,4 @@
   Address: "3720 S. Hanover St., 21225"
   Closure reason: "Operating without a valid license"
   Closure date: "11/19/2026"
-  Date approved to re-open: "None reported yet"
-
-- id: 11
-  Establishment: "Eastern Pizza"
-  Address: "4616 Eastern Ave., 21224"
-  Closure reason: "Improper food handling, general unsanitary conditions, repeat violations"
-  Closure date: "11/18/2026"
-  Date approved to re-open: "11/20/2026"
-
-- id: 12
-  Establishment: "Drip Kreationz (Illegal Vendor)"
-  Address: "5668 The Alameda"
-  Closure reason: "Operating without a valid license"
-  Closure date: "11/18/2026"
-  Date approved to re-open: "None reported yet"
-
-- id: 13
-  Establishment: "Dunkin Food Truck"
-  Address: "1101 Russell St., 21230"
-  Closure reason: "Operating without a valid license"
-  Closure date: "11/17/2026"
   Date approved to re-open: "None reported yet"

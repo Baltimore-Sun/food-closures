@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T13:50:44-05:00",
+  "generated": "2026-12-03T09:48:33-05:00",
   "rows": {
     "1": {
       "Address": "630 N. Franklintown Rd., 21216",
@@ -69,27 +69,6 @@
       "Neighborhood": "Brooklyn",
       "Latitude": "39.237122",
       "Longitude": "-76.610472",
-      "Geocode Confidence": "100.0"
-    },
-    "11": {
-      "Address": "4616 Eastern Ave., 21224",
-      "Neighborhood": "Greektown",
-      "Latitude": "39.287211",
-      "Longitude": "-76.556738",
-      "Geocode Confidence": "100.0"
-    },
-    "12": {
-      "Address": "5668 The Alameda",
-      "Neighborhood": "Glen Oaks",
-      "Latitude": "39.360071",
-      "Longitude": "-76.594994",
-      "Geocode Confidence": "100.0"
-    },
-    "13": {
-      "Address": "1101 Russell St., 21230",
-      "Neighborhood": "Stadium Area",
-      "Latitude": "39.278196",
-      "Longitude": "-76.623929",
       "Geocode Confidence": "100.0"
     }
   }
