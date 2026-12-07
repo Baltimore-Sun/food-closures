@@ -14,81 +14,83 @@
 #
 # The next scrape overwrites this file, so publish any edits first.
 #
-# Changes since previous scrape (Dec 1, 2026, 1:50 PM EST): 3 aged out.
-#   Aged out: Eastern Pizza (11/18/2026)
-#   Aged out: Drip Kreationz (Illegal Vendor) (11/18/2026)
-#   Aged out: Dunkin Food Truck (11/17/2026)
+# Changes since previous scrape (Dec 3, 2026, 9:48 AM EST): 5 new, 1 updated, 6 aged out.
+#   New: Elsa Mart (12/7/2026)
+#   New: Royal Farms #169 (12/5/2026)
+#   New: Del Mujil (12/4/2026)
+#   New: Mackey's Caribbean Cuisine (12/3/2026)
+#   New: 7-Eleven (12/3/2026)
+#   Updated: Jersey Mike's (11/24/2026) -- Date approved to re-open
+#   Aged out: Boz's Burger Bistro (11/20/2026)
+#   Aged out: Santa Marias (11/20/2026)
+#   Aged out: Oasis Restaurant and Discotec (11/20/2026)
+#   Aged out: New York Fried Chicken (11/19/2026)
+#   Aged out: Super Discount Mart (11/19/2026)
+#   Aged out: Sazon Latino Restaurant and Grill (11/19/2026)
 #
-# Scrape run: 2026-12-03T09:48:24-05:00
+# Scrape run: 2026-12-07T13:13:37-05:00
 # Source: https://www.baltimorecity.gov/health/our-work/permits-regulations/public-health/recent-food-establishment-closures
 # Mode: recent (days=14)
 
 - id: 1
+  Establishment: "Elsa Mart"
+  Address: "225 N. Paca St., 21201"
+  Closure reason: "No hot water throughout facility, general unsanitary conditions"
+  Closure date: "12/7/2026"
+  Date approved to re-open: "None reported yet"
+
+- id: 2
+  Establishment: "Royal Farms #169"
+  Address: "6201 Pulaski Hwy., 21205"
+  Closure reason: "Fire"
+  Closure date: "12/5/2026"
+  Date approved to re-open: "None reported yet"
+
+- id: 3
+  Establishment: "Del Mujil"
+  Address: "4711 Eastern Ave., 21224"
+  Closure reason: "Operating without a license"
+  Closure date: "12/4/2026"
+  Date approved to re-open: "12/4/2026"
+
+- id: 4
+  Establishment: "Mackey's Caribbean Cuisine"
+  Address: "4201 Sanner Ave., 21206"
+  Closure reason: "Improper handwashing, equipment malfunction, repeat violations"
+  Closure date: "12/3/2026"
+  Date approved to re-open: "12/4/2026"
+
+- id: 5
+  Establishment: "7-Eleven"
+  Address: "55 Market Pl, 21202"
+  Closure reason: "Rodent infestation"
+  Closure date: "12/3/2026"
+  Date approved to re-open: "None reported yet"
+
+- id: 6
   Establishment: "Food City"
   Address: "630 N. Franklintown Rd., 21216"
   Closure reason: "Rodent infestation, general unsanitary conditions, repeat violations"
   Closure date: "11/30/2026"
   Date approved to re-open: "None reported yet"
 
-- id: 2
-  Establishment: "Easy Grocery & Tobacco Mart"
+- id: 7
+  Establishment: "Easy Grocery & Tobacco Mart Inc."
   Address: "4328 Erdman Ave., 21213"
   Closure reason: "No hot water throughout facility"
   Closure date: "11/24/2026"
   Date approved to re-open: "11/25/2026"
 
-- id: 3
+- id: 8
   Establishment: "Jersey Mike's"
   Address: "301 Mission Blvd., 21230"
   Closure reason: "No hot water throughout facility, improper handwashing"
   Closure date: "11/24/2026"
-  Date approved to re-open: "None reported yet"
+  Date approved to re-open: "12/1/2026"
 
-- id: 4
+- id: 9
   Establishment: "Capital Lounge"
   Address: "1531 Pennsylvania Ave., 21217"
   Closure reason: "Rodent infestation, general unsanitary conditions, repeat violations"
   Closure date: "11/23/2026"
   Date approved to re-open: "11/25/2026"
-
-- id: 5
-  Establishment: "Boz's Burger Bistro"
-  Address: "3101 St. Paul St., 21218"
-  Closure reason: "No hot water throughout facility"
-  Closure date: "11/20/2026"
-  Date approved to re-open: "None reported yet"
-
-- id: 6
-  Establishment: "Santa Marias"
-  Address: "1386 Fremont Ave, 21217"
-  Closure reason: "Improper hot holding, improper cold holding, general unsanitary conditions, operating without a valid license"
-  Closure date: "11/20/2026"
-  Date approved to re-open: "None reported yet"
-
-- id: 7
-  Establishment: "Oasis Restaurant and Discotec"
-  Address: "3919 Eastern Ave., 21224"
-  Closure reason: "Rodent infestation, general unsanitary conditions, operating without a valid license"
-  Closure date: "11/20/2026"
-  Date approved to re-open: "None reported yet"
-
-- id: 8
-  Establishment: "New York Fried Chicken"
-  Address: "1215 W. North Ave., 21217"
-  Closure reason: "Rodent infestation, general unsanitary conditions, repeat violations"
-  Closure date: "11/19/2026"
-  Date approved to re-open: "11/24/2026"
-
-- id: 9
-  Establishment: "Super Discount Mart"
-  Address: "3113-15 W. North Ave., 21217"
-  Closure reason: "Operating without a valid license"
-  Closure date: "11/19/2026"
-  Date approved to re-open: "None reported yet"
-
-- id: 10
-  Establishment: "Sazon Latino Restaurant and Grill"
-  Address: "3720 S. Hanover St., 21225"
-  Closure reason: "Operating without a valid license"
-  Closure date: "11/19/2026"
-  Date approved to re-open: "None reported yet"
