@@ -1,9 +1,37 @@
 {
-  "scraped_at": "2026-12-07T13:13:37-05:00",
+  "scraped_at": "2026-12-10T10:27:54-05:00",
   "mode": "recent",
   "days": 14,
-  "fingerprint": "ccbd49642a7d94feb93726428780a935a695839a4eca79052619612ef6de69f4",
+  "fingerprint": "27283945af31f11b02b4e8222537c683df5364957938166cc77dbf7b7e4a7467",
   "rows": [
+    {
+      "Establishment": "New York Fried Chicken",
+      "Address": "1215 W. North Ave., 21217",
+      "Closure reason": "Repeat violations, general unsanitary conditions",
+      "Closure date": "12/8/2026",
+      "Date approved to re-open": "None reported yet"
+    },
+    {
+      "Establishment": "House of Mandi",
+      "Address": "239 S. Broadway, 21231",
+      "Closure reason": "Improper food handling, repeat violations, general unsanitary conditions",
+      "Closure date": "12/8/2026",
+      "Date approved to re-open": "None reported yet"
+    },
+    {
+      "Establishment": "Westwood Mini Market LLC",
+      "Address": "1701 Westwood Ave., 21217",
+      "Closure reason": "Operating without a valid license",
+      "Closure date": "12/8/2026",
+      "Date approved to re-open": "None reported yet"
+    },
+    {
+      "Establishment": "Broadway Hotpot",
+      "Address": "709 S. Broadway, 21231",
+      "Closure reason": "Improper cold holding, repeat violations",
+      "Closure date": "12/8/2026",
+      "Date approved to re-open": "None reported yet"
+    },
     {
       "Establishment": "Elsa Mart",
       "Address": "225 N. Paca St., 21201",
@@ -12,11 +40,32 @@
       "Date approved to re-open": "None reported yet"
     },
     {
+      "Establishment": "Rachael's Dowry Bed and Breakfast",
+      "Address": "637 Washington Blvd., 21230",
+      "Closure reason": "Operating without a valid license",
+      "Closure date": "12/7/2026",
+      "Date approved to re-open": "None reported yet"
+    },
+    {
+      "Establishment": "Nando Shop",
+      "Address": "1641 Pennsylvania Ave., 21217",
+      "Closure reason": "Operating without a valid license",
+      "Closure date": "12/7/2026",
+      "Date approved to re-open": "None reported yet"
+    },
+    {
+      "Establishment": "Fair Price Mart",
+      "Address": "1212 Bayard St., 21230",
+      "Closure reason": "Rodent and insect infestation",
+      "Closure date": "12/7/2026",
+      "Date approved to re-open": "None reported yet"
+    },
+    {
       "Establishment": "Royal Farms #169",
       "Address": "6201 Pulaski Hwy., 21205",
       "Closure reason": "Fire",
       "Closure date": "12/5/2026",
-      "Date approved to re-open": "None reported yet"
+      "Date approved to re-open": "12/7/2026"
     },
     {
       "Establishment": "Del Mujil",
@@ -45,27 +94,6 @@
       "Closure reason": "Rodent infestation, general unsanitary conditions, repeat violations",
       "Closure date": "11/30/2026",
       "Date approved to re-open": "None reported yet"
-    },
-    {
-      "Establishment": "Easy Grocery & Tobacco Mart Inc.",
-      "Address": "4328 Erdman Ave., 21213",
-      "Closure reason": "No hot water throughout facility",
-      "Closure date": "11/24/2026",
-      "Date approved to re-open": "11/25/2026"
-    },
-    {
-      "Establishment": "Jersey Mike's",
-      "Address": "301 Mission Blvd., 21230",
-      "Closure reason": "No hot water throughout facility, improper handwashing",
-      "Closure date": "11/24/2026",
-      "Date approved to re-open": "12/1/2026"
-    },
-    {
-      "Establishment": "Capital Lounge",
-      "Address": "1531 Pennsylvania Ave., 21217",
-      "Closure reason": "Rodent infestation, general unsanitary conditions, repeat violations",
-      "Closure date": "11/23/2026",
-      "Date approved to re-open": "11/25/2026"
     }
   ]
 }
