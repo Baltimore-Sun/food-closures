@@ -1,14 +1,23 @@
 Establishment,Address,Neighborhood,Closure reason,Closure date,Date approved to re-open,Latitude,Longitude,Geocode Confidence
-New York Fried Chicken,"1215 W. North Ave., 21217",Druid Heights,"Repeat violations, general unsanitary conditions",12/8/2026,None reported yet,39.310072,-76.637834,100.0
-House of Mandi,"239 S. Broadway, 21231",Fells Point,"Improper food handling, repeat violations, general unsanitary conditions",12/8/2026,None reported yet,39.288116,-76.593197,100.0
-Westwood Mini Market LLC,"1701 Westwood Ave., 21217",Sandtown-Winchester,Operating without a valid license,12/8/2026,None reported yet,39.308707,-76.645064,100.0
-Broadway Hotpot,"709 S. Broadway, 21231",Fells Point,"Improper cold holding, repeat violations",12/8/2026,None reported yet,39.283267,-76.592954,100.0
-Elsa Mart,"225 N. Paca St., 21201",Downtown,"No hot water throughout facility, general unsanitary conditions",12/7/2026,None reported yet,39.291855,-76.622291,100.0
+Perkins,"1501 Bank St., 21231",Fells Point,Operating beyond the scope of the license,12/16/2026,None reported yet,39.286302,-76.596659,100.0
+Pizza TIme,"2511 Washington Blvd., 21230",Morrell Park,Insect infestation,12/15/2026,12/16/2026,39.266515,-76.652317,100.0
+Clifton Avenue Enterprises,"1837 Clifton Ave., 21217",Mondawmin,"Improper cold holding, operating beyond the scope of the license, general unsanitary condition, repeat violations",12/15/2026,12/16/2026,39.311761,-76.648090,100.0
+D. Girl's Snacks,"Russell and Ostend Sts., 21230",Carroll - Camden Industrial Area,Operating without a valid license,12/13/2026,None reported yet,39.276733,-76.625368,99.74
+China Eutaw Express,"236 N. Eutaw St., 21201",Downtown,"Insect and rodent infestation, improper cold holding, improper hot holding, general unsanitary conditions",12/11/2026,None reported yet,39.292690,-76.621362,100.0
+Downtown Mini Mart,"15-17 N. Howard St., 21201",Downtown,Operating without a valid license,12/11/2026,None reported yet,39.290152,-76.619254,99.47
+American Legion Federal Post #19,"1502 Madison Ave., 21217",Madison Park,Operating beyond the scope of the license,12/11/2026,12/11/2026,39.304720,-76.629333,100.0
+Loyola University- Newman Towers,"4501 N. Charles St., 21210",Loyola/Notre Dame,Fire,12/11/2026,12/13/2026,39.346367,-76.621866,100.0
+Azteca Sportsbar,"1713 Eastern Ave., 21231",Fells Point,Operating without a valid license,12/11/2026,None reported yet,39.285428,-76.592536,100.0
+New Johnsons Lounge,"546 N. Pulaski St., 21223",Midtown-Edmondson,"Operating without a valid license, improper handwashing, general unsanitary conditions",12/11/2026,None reported yet,39.294686,-76.650566,100.0
+New York Fried Chicken,"1215 W. North Ave., 21217",Druid Heights,"Repeat violations, general unsanitary conditions",12/8/2026,12/16/2026,39.310072,-76.637834,100.0
+House of Mandi,"239 S. Broadway, 21231",Fells Point,"Improper food handling, repeat violations, general unsanitary conditions",12/8/2026,12/11/2026,39.288116,-76.593197,100.0
+Westwood Mini Market,"1701 Westwood Ave., 21217",Sandtown-Winchester,Operating without a valid license,12/8/2026,None reported yet,39.308707,-76.645064,100.0
+Broadway Hotpot,"709 S. Broadway, 21231",Fells Point,"Improper cold holding, repeat violations",12/8/2026,12/10/2026,39.283267,-76.592954,100.0
+Elsa Mart,"225 N. Paca St., 21201",Downtown,"No hot water throughout facility, general unsanitary conditions",12/7/2026,12/16/2026,39.291855,-76.622291,100.0
 Rachael's Dowry Bed and Breakfast,"637 Washington Blvd., 21230",Ridgely's Delight,Operating without a valid license,12/7/2026,None reported yet,39.284170,-76.624459,100.0
 Nando Shop,"1641 Pennsylvania Ave., 21217",Upton,Operating without a valid license,12/7/2026,None reported yet,39.303504,-76.634356,100.0
 Fair Price Mart,"1212 Bayard St., 21230",Washington Village/Pigtown,Rodent and insect infestation,12/7/2026,None reported yet,39.279091,-76.636420,100.0
-Royal Farms #169,"6201 Pulaski Hwy., 21205",Pulaski Industrial Area,Fire,12/5/2026,12/7/2026,39.302442,-76.543381,100.0
+Royal Farms,"6201 Pulaski Hwy., 21205",Pulaski Industrial Area,Fire,12/5/2026,12/7/2026,39.302442,-76.543381,100.0
 Del Mujil,"4711 Eastern Ave., 21224",Greektown,Operating without a license,12/4/2026,12/4/2026,39.286865,-76.556155,100.0
 Mackey's Caribbean Cuisine,"4201 Sanner Ave., 21206",Frankford,"Improper handwashing, equipment malfunction, repeat violations",12/3/2026,12/4/2026,39.330541,-76.561845,100.0
 7-Eleven,"55 Market Pl, 21202",Downtown,Rodent infestation,12/3/2026,None reported yet,39.288341,-76.606156,100.0
-Food City,"630 N. Franklintown Rd., 21216",Mosher,"Rodent infestation, general unsanitary conditions, repeat violations",11/30/2026,None reported yet,39.295322,-76.664767,100.0
