@@ -14,9 +14,9 @@
 #
 # The next scrape overwrites this file, so publish any edits first.
 #
-# Data unchanged since previous scrape (Dec 16, 2026, 7:00 PM EST).
+# Data unchanged since previous scrape (Dec 16, 2026, 7:10 PM EST).
 #
-# Scrape run: 2026-12-16T19:10:53-05:00
+# Scrape run: 2026-12-17T09:56:03-05:00
 # Source: https://www.baltimorecity.gov/health/our-work/permits-regulations/public-health/recent-food-establishment-closures
 # Mode: recent (days=14)
 
@@ -28,21 +28,21 @@
   Date approved to re-open: "None reported yet"
 
 - id: 2
-  Establishment: "Pizza Time"
+  Establishment: "Pizza TIme"
   Address: "2511 Washington Blvd., 21230"
   Closure reason: "Insect infestation"
   Closure date: "12/15/2026"
   Date approved to re-open: "12/16/2026"
 
 - id: 3
-  Establishment: "Clifton Avenue Enterprises"
+  Establishment: "Clifton Avenue Enterprises LLC"
   Address: "1837 Clifton Ave., 21217"
   Closure reason: "Improper cold holding, operating beyond the scope of the license, general unsanitary condition, repeat violations"
   Closure date: "12/15/2026"
   Date approved to re-open: "12/16/2026"
 
 - id: 4
-  Establishment: "D. Girl's Snacks"
+  Establishment: "D. Girl's Snacks [M-0045]"
   Address: "Russell and Ostend Sts., 21230"
   Closure reason: "Operating without a valid license"
   Closure date: "12/13/2026"
@@ -56,7 +56,7 @@
   Date approved to re-open: "None reported yet"
 
 - id: 6
-  Establishment: "Downtown Mini Mart"
+  Establishment: "Downtown Mini Mart Inc. [1st Floor]"
   Address: "15-17 N. Howard St., 21201"
   Closure reason: "Operating without a valid license"
   Closure date: "12/11/2026"
@@ -70,7 +70,7 @@
   Date approved to re-open: "12/11/2026"
 
 - id: 8
-  Establishment: "Loyola University - Newman Towers"
+  Establishment: "Loyola University- Newman Towers"
   Address: "4501 N. Charles St., 21210"
   Closure reason: "Fire"
   Closure date: "12/11/2026"
@@ -105,7 +105,7 @@
   Date approved to re-open: "12/11/2026"
 
 - id: 13
-  Establishment: "Westwood Mini Market"
+  Establishment: "Westwood Mini Market LLC"
   Address: "1701 Westwood Ave., 21217"
   Closure reason: "Operating without a valid license"
   Closure date: "12/8/2026"
@@ -147,7 +147,7 @@
   Date approved to re-open: "None reported yet"
 
 - id: 19
-  Establishment: "Royal Farms"
+  Establishment: "Royal Farms #169"
   Address: "6201 Pulaski Hwy., 21205"
   Closure reason: "Fire"
   Closure date: "12/5/2026"
