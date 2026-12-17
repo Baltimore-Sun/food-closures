@@ -14,99 +14,177 @@
 #
 # The next scrape overwrites this file, so publish any edits first.
 #
-# Data unchanged since previous scrape (Dec 10, 2026, 10:27 AM EST).
+# Changes since previous scrape (Dec 11, 2026, 6:15 PM EST): 10 new, 4 updated, 1 aged out.
+#   New: Perkins (12/16/2026)
+#   New: Pizza TIme (12/15/2026)
+#   New: Clifton Avenue Enterprises LLC (12/15/2026)
+#   New: D. Girl's Snacks [M-0045] (12/13/2026)
+#   New: China Eutaw Express (12/11/2026)
+#   New: Downtown Mini Mart Inc. [1st Floor] (12/11/2026)
+#   New: American Legion Federal Post #19 (12/11/2026)
+#   New: Loyola University- Newman Towers (12/11/2026)
+#   New: Azteca Sportsbar (12/11/2026)
+#   New: New Johnsons Lounge (12/11/2026)
+#   Updated: New York Fried Chicken (12/8/2026) -- Date approved to re-open
+#   Updated: House of Mandi (12/8/2026) -- Date approved to re-open
+#   Updated: Broadway Hotpot (12/8/2026) -- Date approved to re-open
+#   Updated: Elsa Mart (12/7/2026) -- Date approved to re-open
+#   Aged out: Food City (11/30/2026)
 #
-# Scrape run: 2026-12-11T18:15:54-05:00
+# Scrape run: 2026-12-16T19:00:16-05:00
 # Source: https://www.baltimorecity.gov/health/our-work/permits-regulations/public-health/recent-food-establishment-closures
 # Mode: recent (days=14)
 
 - id: 1
+  Establishment: "Perkins"
+  Address: "1501 Bank St., 21231"
+  Closure reason: "Operating beyond the scope of the license"
+  Closure date: "12/16/2026"
+  Date approved to re-open: "None reported yet"
+
+- id: 2
+  Establishment: "Pizza TIme"
+  Address: "2511 Washington Blvd., 21230"
+  Closure reason: "Insect infestation"
+  Closure date: "12/15/2026"
+  Date approved to re-open: "12/16/2026"
+
+- id: 3
+  Establishment: "Clifton Avenue Enterprises LLC"
+  Address: "1837 Clifton Ave., 21217"
+  Closure reason: "Improper cold holding, operating beyond the scope of the license, general unsanitary condition, repeat violations"
+  Closure date: "12/15/2026"
+  Date approved to re-open: "12/16/2026"
+
+- id: 4
+  Establishment: "D. Girl's Snacks [M-0045]"
+  Address: "Russell and Ostend Sts., 21230"
+  Closure reason: "Operating without a valid license"
+  Closure date: "12/13/2026"
+  Date approved to re-open: "None reported yet"
+
+- id: 5
+  Establishment: "China Eutaw Express"
+  Address: "236 N. Eutaw St., 21201"
+  Closure reason: "Insect and rodent infestation, improper cold holding, improper hot holding, general unsanitary conditions"
+  Closure date: "12/11/2026"
+  Date approved to re-open: "None reported yet"
+
+- id: 6
+  Establishment: "Downtown Mini Mart Inc. [1st Floor]"
+  Address: "15-17 N. Howard St., 21201"
+  Closure reason: "Operating without a valid license"
+  Closure date: "12/11/2026"
+  Date approved to re-open: "None reported yet"
+
+- id: 7
+  Establishment: "American Legion Federal Post #19"
+  Address: "1502 Madison Ave., 21217"
+  Closure reason: "Operating beyond the scope of the license"
+  Closure date: "12/11/2026"
+  Date approved to re-open: "12/11/2026"
+
+- id: 8
+  Establishment: "Loyola University- Newman Towers"
+  Address: "4501 N. Charles St., 21210"
+  Closure reason: "Fire"
+  Closure date: "12/11/2026"
+  Date approved to re-open: "12/13/2026"
+
+- id: 9
+  Establishment: "Azteca Sportsbar"
+  Address: "1713 Eastern Ave., 21231"
+  Closure reason: "Operating without a valid license"
+  Closure date: "12/11/2026"
+  Date approved to re-open: "None reported yet"
+
+- id: 10
+  Establishment: "New Johnsons Lounge"
+  Address: "546 N. Pulaski St., 21223"
+  Closure reason: "Operating without a valid license, improper handwashing, general unsanitary conditions"
+  Closure date: "12/11/2026"
+  Date approved to re-open: "None reported yet"
+
+- id: 11
   Establishment: "New York Fried Chicken"
   Address: "1215 W. North Ave., 21217"
   Closure reason: "Repeat violations, general unsanitary conditions"
   Closure date: "12/8/2026"
-  Date approved to re-open: "None reported yet"
+  Date approved to re-open: "12/16/2026"
 
-- id: 2
+- id: 12
   Establishment: "House of Mandi"
   Address: "239 S. Broadway, 21231"
   Closure reason: "Improper food handling, repeat violations, general unsanitary conditions"
   Closure date: "12/8/2026"
-  Date approved to re-open: "None reported yet"
+  Date approved to re-open: "12/11/2026"
 
-- id: 3
+- id: 13
   Establishment: "Westwood Mini Market LLC"
   Address: "1701 Westwood Ave., 21217"
   Closure reason: "Operating without a valid license"
   Closure date: "12/8/2026"
   Date approved to re-open: "None reported yet"
 
-- id: 4
+- id: 14
   Establishment: "Broadway Hotpot"
   Address: "709 S. Broadway, 21231"
   Closure reason: "Improper cold holding, repeat violations"
   Closure date: "12/8/2026"
-  Date approved to re-open: "None reported yet"
+  Date approved to re-open: "12/10/2026"
 
-- id: 5
+- id: 15
   Establishment: "Elsa Mart"
   Address: "225 N. Paca St., 21201"
   Closure reason: "No hot water throughout facility, general unsanitary conditions"
   Closure date: "12/7/2026"
-  Date approved to re-open: "None reported yet"
+  Date approved to re-open: "12/16/2026"
 
-- id: 6
+- id: 16
   Establishment: "Rachael's Dowry Bed and Breakfast"
   Address: "637 Washington Blvd., 21230"
   Closure reason: "Operating without a valid license"
   Closure date: "12/7/2026"
   Date approved to re-open: "None reported yet"
 
-- id: 7
+- id: 17
   Establishment: "Nando Shop"
   Address: "1641 Pennsylvania Ave., 21217"
   Closure reason: "Operating without a valid license"
   Closure date: "12/7/2026"
   Date approved to re-open: "None reported yet"
 
-- id: 8
+- id: 18
   Establishment: "Fair Price Mart"
   Address: "1212 Bayard St., 21230"
   Closure reason: "Rodent and insect infestation"
   Closure date: "12/7/2026"
   Date approved to re-open: "None reported yet"
 
-- id: 9
+- id: 19
   Establishment: "Royal Farms #169"
   Address: "6201 Pulaski Hwy., 21205"
   Closure reason: "Fire"
   Closure date: "12/5/2026"
   Date approved to re-open: "12/7/2026"
 
-- id: 10
+- id: 20
   Establishment: "Del Mujil"
   Address: "4711 Eastern Ave., 21224"
   Closure reason: "Operating without a license"
   Closure date: "12/4/2026"
   Date approved to re-open: "12/4/2026"
 
-- id: 11
+- id: 21
   Establishment: "Mackey's Caribbean Cuisine"
   Address: "4201 Sanner Ave., 21206"
   Closure reason: "Improper handwashing, equipment malfunction, repeat violations"
   Closure date: "12/3/2026"
   Date approved to re-open: "12/4/2026"
 
-- id: 12
+- id: 22
   Establishment: "7-Eleven"
   Address: "55 Market Pl, 21202"
   Closure reason: "Rodent infestation"
   Closure date: "12/3/2026"
-  Date approved to re-open: "None reported yet"
-
-- id: 13
-  Establishment: "Food City"
-  Address: "630 N. Franklintown Rd., 21216"
-  Closure reason: "Rodent infestation, general unsanitary conditions, repeat violations"
-  Closure date: "11/30/2026"
   Date approved to re-open: "None reported yet"

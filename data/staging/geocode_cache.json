@@ -1,95 +1,158 @@
 {
-  "generated": "2026-12-11T18:16:02-05:00",
+  "generated": "2026-12-16T19:00:28-05:00",
   "rows": {
     "1": {
+      "Address": "1501 Bank St., 21231",
+      "Neighborhood": "Fells Point",
+      "Latitude": "39.286302",
+      "Longitude": "-76.596659",
+      "Geocode Confidence": "100.0"
+    },
+    "2": {
+      "Address": "2511 Washington Blvd., 21230",
+      "Neighborhood": "Morrell Park",
+      "Latitude": "39.266515",
+      "Longitude": "-76.652317",
+      "Geocode Confidence": "100.0"
+    },
+    "3": {
+      "Address": "1837 Clifton Ave., 21217",
+      "Neighborhood": "Mondawmin",
+      "Latitude": "39.311761",
+      "Longitude": "-76.648090",
+      "Geocode Confidence": "100.0"
+    },
+    "4": {
+      "Address": "Russell and Ostend Sts., 21230",
+      "Neighborhood": "Carroll - Camden Industrial Area",
+      "Latitude": "39.276733",
+      "Longitude": "-76.625368",
+      "Geocode Confidence": "99.74"
+    },
+    "5": {
+      "Address": "236 N. Eutaw St., 21201",
+      "Neighborhood": "Downtown",
+      "Latitude": "39.292690",
+      "Longitude": "-76.621362",
+      "Geocode Confidence": "100.0"
+    },
+    "6": {
+      "Address": "15-17 N. Howard St., 21201",
+      "Neighborhood": "Downtown",
+      "Latitude": "39.290152",
+      "Longitude": "-76.619254",
+      "Geocode Confidence": "99.47"
+    },
+    "7": {
+      "Address": "1502 Madison Ave., 21217",
+      "Neighborhood": "Madison Park",
+      "Latitude": "39.304720",
+      "Longitude": "-76.629333",
+      "Geocode Confidence": "100.0"
+    },
+    "8": {
+      "Address": "4501 N. Charles St., 21210",
+      "Neighborhood": "Loyola/Notre Dame",
+      "Latitude": "39.346367",
+      "Longitude": "-76.621866",
+      "Geocode Confidence": "100.0"
+    },
+    "9": {
+      "Address": "1713 Eastern Ave., 21231",
+      "Neighborhood": "Fells Point",
+      "Latitude": "39.285428",
+      "Longitude": "-76.592536",
+      "Geocode Confidence": "100.0"
+    },
+    "10": {
+      "Address": "546 N. Pulaski St., 21223",
+      "Neighborhood": "Midtown-Edmondson",
+      "Latitude": "39.294686",
+      "Longitude": "-76.650566",
+      "Geocode Confidence": "100.0"
+    },
+    "11": {
       "Address": "1215 W. North Ave., 21217",
       "Neighborhood": "Druid Heights",
       "Latitude": "39.310072",
       "Longitude": "-76.637834",
       "Geocode Confidence": "100.0"
     },
-    "2": {
+    "12": {
       "Address": "239 S. Broadway, 21231",
       "Neighborhood": "Fells Point",
       "Latitude": "39.288116",
       "Longitude": "-76.593197",
       "Geocode Confidence": "100.0"
     },
-    "3": {
+    "13": {
       "Address": "1701 Westwood Ave., 21217",
       "Neighborhood": "Sandtown-Winchester",
       "Latitude": "39.308707",
       "Longitude": "-76.645064",
       "Geocode Confidence": "100.0"
     },
-    "4": {
+    "14": {
       "Address": "709 S. Broadway, 21231",
       "Neighborhood": "Fells Point",
       "Latitude": "39.283267",
       "Longitude": "-76.592954",
       "Geocode Confidence": "100.0"
     },
-    "5": {
+    "15": {
       "Address": "225 N. Paca St., 21201",
       "Neighborhood": "Downtown",
       "Latitude": "39.291855",
       "Longitude": "-76.622291",
       "Geocode Confidence": "100.0"
     },
-    "6": {
+    "16": {
       "Address": "637 Washington Blvd., 21230",
       "Neighborhood": "Ridgely's Delight",
       "Latitude": "39.284170",
       "Longitude": "-76.624459",
       "Geocode Confidence": "100.0"
     },
-    "7": {
+    "17": {
       "Address": "1641 Pennsylvania Ave., 21217",
       "Neighborhood": "Upton",
       "Latitude": "39.303504",
       "Longitude": "-76.634356",
       "Geocode Confidence": "100.0"
     },
-    "8": {
+    "18": {
       "Address": "1212 Bayard St., 21230",
       "Neighborhood": "Washington Village/Pigtown",
       "Latitude": "39.279091",
       "Longitude": "-76.636420",
       "Geocode Confidence": "100.0"
     },
-    "9": {
+    "19": {
       "Address": "6201 Pulaski Hwy., 21205",
       "Neighborhood": "Pulaski Industrial Area",
       "Latitude": "39.302442",
       "Longitude": "-76.543381",
       "Geocode Confidence": "100.0"
     },
-    "10": {
+    "20": {
       "Address": "4711 Eastern Ave., 21224",
       "Neighborhood": "Greektown",
       "Latitude": "39.286865",
       "Longitude": "-76.556155",
       "Geocode Confidence": "100.0"
     },
-    "11": {
+    "21": {
       "Address": "4201 Sanner Ave., 21206",
       "Neighborhood": "Frankford",
       "Latitude": "39.330541",
       "Longitude": "-76.561845",
       "Geocode Confidence": "100.0"
     },
-    "12": {
+    "22": {
       "Address": "55 Market Pl, 21202",
       "Neighborhood": "Downtown",
       "Latitude": "39.288341",
       "Longitude": "-76.606156",
-      "Geocode Confidence": "100.0"
-    },
-    "13": {
-      "Address": "630 N. Franklintown Rd., 21216",
-      "Neighborhood": "Mosher",
-      "Latitude": "39.295322",
-      "Longitude": "-76.664767",
       "Geocode Confidence": "100.0"
     }
   }
