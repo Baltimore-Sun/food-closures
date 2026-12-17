@@ -14,24 +14,9 @@
 #
 # The next scrape overwrites this file, so publish any edits first.
 #
-# Changes since previous scrape (Dec 11, 2026, 6:15 PM EST): 10 new, 4 updated, 1 aged out.
-#   New: Perkins (12/16/2026)
-#   New: Pizza TIme (12/15/2026)
-#   New: Clifton Avenue Enterprises LLC (12/15/2026)
-#   New: D. Girl's Snacks [M-0045] (12/13/2026)
-#   New: China Eutaw Express (12/11/2026)
-#   New: Downtown Mini Mart Inc. [1st Floor] (12/11/2026)
-#   New: American Legion Federal Post #19 (12/11/2026)
-#   New: Loyola University- Newman Towers (12/11/2026)
-#   New: Azteca Sportsbar (12/11/2026)
-#   New: New Johnsons Lounge (12/11/2026)
-#   Updated: New York Fried Chicken (12/8/2026) -- Date approved to re-open
-#   Updated: House of Mandi (12/8/2026) -- Date approved to re-open
-#   Updated: Broadway Hotpot (12/8/2026) -- Date approved to re-open
-#   Updated: Elsa Mart (12/7/2026) -- Date approved to re-open
-#   Aged out: Food City (11/30/2026)
+# Data unchanged since previous scrape (Dec 16, 2026, 7:00 PM EST).
 #
-# Scrape run: 2026-12-16T19:00:16-05:00
+# Scrape run: 2026-12-16T19:10:53-05:00
 # Source: https://www.baltimorecity.gov/health/our-work/permits-regulations/public-health/recent-food-establishment-closures
 # Mode: recent (days=14)
 
@@ -50,14 +35,14 @@
   Date approved to re-open: "12/16/2026"
 
 - id: 3
-  Establishment: "Clifton Avenue Enterprises"
+  Establishment: "Clifton Avenue Enterprises LLC"
   Address: "1837 Clifton Ave., 21217"
   Closure reason: "Improper cold holding, operating beyond the scope of the license, general unsanitary condition, repeat violations"
   Closure date: "12/15/2026"
   Date approved to re-open: "12/16/2026"
 
 - id: 4
-  Establishment: "D. Girl's Snacks"
+  Establishment: "D. Girl's Snacks [M-0045]"
   Address: "Russell and Ostend Sts., 21230"
   Closure reason: "Operating without a valid license"
   Closure date: "12/13/2026"
@@ -71,7 +56,7 @@
   Date approved to re-open: "None reported yet"
 
 - id: 6
-  Establishment: "Downtown Mini Mart"
+  Establishment: "Downtown Mini Mart Inc. [1st Floor]"
   Address: "15-17 N. Howard St., 21201"
   Closure reason: "Operating without a valid license"
   Closure date: "12/11/2026"
@@ -120,7 +105,7 @@
   Date approved to re-open: "12/11/2026"
 
 - id: 13
-  Establishment: "Westwood Mini Market"
+  Establishment: "Westwood Mini Market LLC"
   Address: "1701 Westwood Ave., 21217"
   Closure reason: "Operating without a valid license"
   Closure date: "12/8/2026"
@@ -162,7 +147,7 @@
   Date approved to re-open: "None reported yet"
 
 - id: 19
-  Establishment: "Royal Farms"
+  Establishment: "Royal Farms #169"
   Address: "6201 Pulaski Hwy., 21205"
   Closure reason: "Fire"
   Closure date: "12/5/2026"
