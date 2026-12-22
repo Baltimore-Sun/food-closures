@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-17T09:56:03-05:00",
+  "scraped_at": "2026-12-22T10:23:41-05:00",
   "mode": "recent",
   "days": 14,
-  "fingerprint": "5db76e72ef0f14403b78ce7eb6bf2ee6e1eaa48518dabb64bfe54a315be6805e",
+  "fingerprint": "426dd82e2a6b914f57cd41a801b196bda2251141939a42a74db02dc93dad29b5",
   "rows": [
     {
       "Establishment": "Perkins",
@@ -101,62 +101,6 @@
       "Closure reason": "Improper cold holding, repeat violations",
       "Closure date": "12/8/2026",
       "Date approved to re-open": "12/10/2026"
-    },
-    {
-      "Establishment": "Elsa Mart",
-      "Address": "225 N. Paca St., 21201",
-      "Closure reason": "No hot water throughout facility, general unsanitary conditions",
-      "Closure date": "12/7/2026",
-      "Date approved to re-open": "12/16/2026"
-    },
-    {
-      "Establishment": "Rachael's Dowry Bed and Breakfast",
-      "Address": "637 Washington Blvd., 21230",
-      "Closure reason": "Operating without a valid license",
-      "Closure date": "12/7/2026",
-      "Date approved to re-open": "None reported yet"
-    },
-    {
-      "Establishment": "Nando Shop",
-      "Address": "1641 Pennsylvania Ave., 21217",
-      "Closure reason": "Operating without a valid license",
-      "Closure date": "12/7/2026",
-      "Date approved to re-open": "None reported yet"
-    },
-    {
-      "Establishment": "Fair Price Mart",
-      "Address": "1212 Bayard St., 21230",
-      "Closure reason": "Rodent and insect infestation",
-      "Closure date": "12/7/2026",
-      "Date approved to re-open": "None reported yet"
-    },
-    {
-      "Establishment": "Royal Farms #169",
-      "Address": "6201 Pulaski Hwy., 21205",
-      "Closure reason": "Fire",
-      "Closure date": "12/5/2026",
-      "Date approved to re-open": "12/7/2026"
-    },
-    {
-      "Establishment": "Del Mujil",
-      "Address": "4711 Eastern Ave., 21224",
-      "Closure reason": "Operating without a license",
-      "Closure date": "12/4/2026",
-      "Date approved to re-open": "12/4/2026"
-    },
-    {
-      "Establishment": "Mackey's Caribbean Cuisine",
-      "Address": "4201 Sanner Ave., 21206",
-      "Closure reason": "Improper handwashing, equipment malfunction, repeat violations",
-      "Closure date": "12/3/2026",
-      "Date approved to re-open": "12/4/2026"
-    },
-    {
-      "Establishment": "7-Eleven",
-      "Address": "55 Market Pl, 21202",
-      "Closure reason": "Rodent infestation",
-      "Closure date": "12/3/2026",
-      "Date approved to re-open": "None reported yet"
     }
   ]
 }

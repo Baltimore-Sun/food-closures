@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T09:56:15-05:00",
+  "generated": "2026-12-22T10:23:51-05:00",
   "rows": {
     "1": {
       "Address": "1501 Bank St., 21231",
@@ -97,62 +97,6 @@
       "Neighborhood": "Fells Point",
       "Latitude": "39.283267",
       "Longitude": "-76.592954",
-      "Geocode Confidence": "100.0"
-    },
-    "15": {
-      "Address": "225 N. Paca St., 21201",
-      "Neighborhood": "Downtown",
-      "Latitude": "39.291855",
-      "Longitude": "-76.622291",
-      "Geocode Confidence": "100.0"
-    },
-    "16": {
-      "Address": "637 Washington Blvd., 21230",
-      "Neighborhood": "Ridgely's Delight",
-      "Latitude": "39.284170",
-      "Longitude": "-76.624459",
-      "Geocode Confidence": "100.0"
-    },
-    "17": {
-      "Address": "1641 Pennsylvania Ave., 21217",
-      "Neighborhood": "Upton",
-      "Latitude": "39.303504",
-      "Longitude": "-76.634356",
-      "Geocode Confidence": "100.0"
-    },
-    "18": {
-      "Address": "1212 Bayard St., 21230",
-      "Neighborhood": "Washington Village/Pigtown",
-      "Latitude": "39.279091",
-      "Longitude": "-76.636420",
-      "Geocode Confidence": "100.0"
-    },
-    "19": {
-      "Address": "6201 Pulaski Hwy., 21205",
-      "Neighborhood": "Pulaski Industrial Area",
-      "Latitude": "39.302442",
-      "Longitude": "-76.543381",
-      "Geocode Confidence": "100.0"
-    },
-    "20": {
-      "Address": "4711 Eastern Ave., 21224",
-      "Neighborhood": "Greektown",
-      "Latitude": "39.286865",
-      "Longitude": "-76.556155",
-      "Geocode Confidence": "100.0"
-    },
-    "21": {
-      "Address": "4201 Sanner Ave., 21206",
-      "Neighborhood": "Frankford",
-      "Latitude": "39.330541",
-      "Longitude": "-76.561845",
-      "Geocode Confidence": "100.0"
-    },
-    "22": {
-      "Address": "55 Market Pl, 21202",
-      "Neighborhood": "Downtown",
-      "Latitude": "39.288341",
-      "Longitude": "-76.606156",
       "Geocode Confidence": "100.0"
     }
   }
