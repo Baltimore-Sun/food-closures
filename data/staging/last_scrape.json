@@ -1,106 +1,29 @@
 {
-  "scraped_at": "2026-12-22T10:23:41-05:00",
+  "scraped_at": "2026-12-31T09:22:45-05:00",
   "mode": "recent",
   "days": 14,
-  "fingerprint": "426dd82e2a6b914f57cd41a801b196bda2251141939a42a74db02dc93dad29b5",
+  "fingerprint": "5e34f12c019a494777198f500fcf4e0c05d66dede718df70931f50bf50012e07",
   "rows": [
     {
-      "Establishment": "Perkins",
-      "Address": "1501 Bank St., 21231",
-      "Closure reason": "Operating beyond the scope of the license",
-      "Closure date": "12/16/2026",
-      "Date approved to re-open": "None reported yet"
-    },
-    {
-      "Establishment": "Pizza TIme",
-      "Address": "2511 Washington Blvd., 21230",
-      "Closure reason": "Insect infestation",
-      "Closure date": "12/15/2026",
-      "Date approved to re-open": "12/16/2026"
-    },
-    {
-      "Establishment": "Clifton Avenue Enterprises LLC",
-      "Address": "1837 Clifton Ave., 21217",
-      "Closure reason": "Improper cold holding, operating beyond the scope of the license, general unsanitary condition, repeat violations",
-      "Closure date": "12/15/2026",
-      "Date approved to re-open": "12/16/2026"
-    },
-    {
-      "Establishment": "D. Girl's Snacks [M-0045]",
-      "Address": "Russell and Ostend Sts., 21230",
+      "Establishment": "Pluto's Book Store LLC",
+      "Address": "1037 Light St., 21230",
       "Closure reason": "Operating without a valid license",
-      "Closure date": "12/13/2026",
+      "Closure date": "12/29/2026",
       "Date approved to re-open": "None reported yet"
     },
     {
-      "Establishment": "China Eutaw Express",
-      "Address": "236 N. Eutaw St., 21201",
-      "Closure reason": "Insect and rodent infestation, improper cold holding, improper hot holding, general unsanitary conditions",
-      "Closure date": "12/11/2026",
-      "Date approved to re-open": "None reported yet"
-    },
-    {
-      "Establishment": "Downtown Mini Mart Inc. [1st Floor]",
-      "Address": "15-17 N. Howard St., 21201",
+      "Establishment": "Two Brothers Grocery",
+      "Address": "1939 E. North Ave., 21213",
       "Closure reason": "Operating without a valid license",
-      "Closure date": "12/11/2026",
+      "Closure date": "12/29/2026",
       "Date approved to re-open": "None reported yet"
     },
     {
-      "Establishment": "American Legion Federal Post #19",
-      "Address": "1502 Madison Ave., 21217",
-      "Closure reason": "Operating beyond the scope of the license",
-      "Closure date": "12/11/2026",
-      "Date approved to re-open": "12/11/2026"
-    },
-    {
-      "Establishment": "Loyola University- Newman Towers",
-      "Address": "4501 N. Charles St., 21210",
-      "Closure reason": "Fire",
-      "Closure date": "12/11/2026",
-      "Date approved to re-open": "12/13/2026"
-    },
-    {
-      "Establishment": "Azteca Sportsbar",
-      "Address": "1713 Eastern Ave., 21231",
-      "Closure reason": "Operating without a valid license",
-      "Closure date": "12/11/2026",
+      "Establishment": "Royal Carryout",
+      "Address": "4578 Edmondson Ave., 21229",
+      "Closure reason": "General unsanitary conditions",
+      "Closure date": "12/29/2026",
       "Date approved to re-open": "None reported yet"
-    },
-    {
-      "Establishment": "New Johnsons Lounge",
-      "Address": "546 N. Pulaski St., 21223",
-      "Closure reason": "Operating without a valid license, improper handwashing, general unsanitary conditions",
-      "Closure date": "12/11/2026",
-      "Date approved to re-open": "None reported yet"
-    },
-    {
-      "Establishment": "New York Fried Chicken",
-      "Address": "1215 W. North Ave., 21217",
-      "Closure reason": "Repeat violations, general unsanitary conditions",
-      "Closure date": "12/8/2026",
-      "Date approved to re-open": "12/16/2026"
-    },
-    {
-      "Establishment": "House of Mandi",
-      "Address": "239 S. Broadway, 21231",
-      "Closure reason": "Improper food handling, repeat violations, general unsanitary conditions",
-      "Closure date": "12/8/2026",
-      "Date approved to re-open": "12/11/2026"
-    },
-    {
-      "Establishment": "Westwood Mini Market LLC",
-      "Address": "1701 Westwood Ave., 21217",
-      "Closure reason": "Operating without a valid license",
-      "Closure date": "12/8/2026",
-      "Date approved to re-open": "None reported yet"
-    },
-    {
-      "Establishment": "Broadway Hotpot",
-      "Address": "709 S. Broadway, 21231",
-      "Closure reason": "Improper cold holding, repeat violations",
-      "Closure date": "12/8/2026",
-      "Date approved to re-open": "12/10/2026"
     }
   ]
 }

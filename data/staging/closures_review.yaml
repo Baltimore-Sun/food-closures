@@ -14,114 +14,46 @@
 #
 # The next scrape overwrites this file, so publish any edits first.
 #
-# Changes since previous scrape (Dec 17, 2026, 9:56 AM EST): 8 aged out.
-#   Aged out: Elsa Mart (12/7/2026)
-#   Aged out: Rachael's Dowry Bed and Breakfast (12/7/2026)
-#   Aged out: Nando Shop (12/7/2026)
-#   Aged out: Fair Price Mart (12/7/2026)
-#   Aged out: Royal Farms #169 (12/5/2026)
-#   Aged out: Del Mujil (12/4/2026)
-#   Aged out: Mackey's Caribbean Cuisine (12/3/2026)
-#   Aged out: 7-Eleven (12/3/2026)
+# Changes since previous scrape (Dec 22, 2026, 10:23 AM EST): 3 new, 14 aged out.
+#   New: Pluto's Book Store LLC (12/29/2026)
+#   New: Two Brothers Grocery (12/29/2026)
+#   New: Royal Carryout (12/29/2026)
+#   Aged out: Perkins (12/16/2026)
+#   Aged out: Pizza TIme (12/15/2026)
+#   Aged out: Clifton Avenue Enterprises LLC (12/15/2026)
+#   Aged out: D. Girl's Snacks [M-0045] (12/13/2026)
+#   Aged out: China Eutaw Express (12/11/2026)
+#   Aged out: Downtown Mini Mart Inc. [1st Floor] (12/11/2026)
+#   Aged out: American Legion Federal Post #19 (12/11/2026)
+#   Aged out: Loyola University- Newman Towers (12/11/2026)
+#   Aged out: Azteca Sportsbar (12/11/2026)
+#   Aged out: New Johnsons Lounge (12/11/2026)
+#   Aged out: New York Fried Chicken (12/8/2026)
+#   Aged out: House of Mandi (12/8/2026)
+#   Aged out: Westwood Mini Market LLC (12/8/2026)
+#   Aged out: Broadway Hotpot (12/8/2026)
 #
-# Scrape run: 2026-12-22T10:23:41-05:00
+# Scrape run: 2026-12-31T09:22:45-05:00
 # Source: https://www.baltimorecity.gov/health/our-work/permits-regulations/public-health/recent-food-establishment-closures
 # Mode: recent (days=14)
 
 - id: 1
-  Establishment: "Perkins"
-  Address: "1501 Bank St., 21231"
-  Closure reason: "Operating beyond the scope of the license"
-  Closure date: "12/16/2026"
+  Establishment: "Pluto's Book Store LLC"
+  Address: "1037 Light St., 21230"
+  Closure reason: "Operating without a valid license"
+  Closure date: "12/29/2026"
   Date approved to re-open: "None reported yet"
 
 - id: 2
-  Establishment: "Pizza Time"
-  Address: "2511 Washington Blvd., 21230"
-  Closure reason: "Insect infestation"
-  Closure date: "12/15/2026"
-  Date approved to re-open: "12/16/2026"
+  Establishment: "Two Brothers Grocery"
+  Address: "1939 E. North Ave., 21213"
+  Closure reason: "Operating without a valid license"
+  Closure date: "12/29/2026"
+  Date approved to re-open: "None reported yet"
 
 - id: 3
-  Establishment: "Clifton Avenue Enterprises"
-  Address: "1837 Clifton Ave., 21217"
-  Closure reason: "Improper cold holding, operating beyond the scope of the license, general unsanitary conditions, repeat violations"
-  Closure date: "12/15/2026"
-  Date approved to re-open: "12/16/2026"
-
-- id: 4
-  Establishment: "D. Girl's Snacks"
-  Address: "Russell and Ostend streets, 21230"
-  Closure reason: "Operating without a valid license"
-  Closure date: "12/13/2026"
+  Establishment: "Royal Carryout"
+  Address: "4578 Edmondson Ave., 21229"
+  Closure reason: "General unsanitary conditions"
+  Closure date: "12/29/2026"
   Date approved to re-open: "None reported yet"
-
-- id: 5
-  Establishment: "China Eutaw Express"
-  Address: "236 N. Eutaw St., 21201"
-  Closure reason: "Insect and rodent infestation, improper cold holding, improper hot holding, general unsanitary conditions"
-  Closure date: "12/11/2026"
-  Date approved to re-open: "None reported yet"
-
-- id: 6
-  Establishment: "Downtown Mini Mart Inc."
-  Address: "15-17 N. Howard St., 21201"
-  Closure reason: "Operating without a valid license"
-  Closure date: "12/11/2026"
-  Date approved to re-open: "None reported yet"
-
-- id: 7
-  Establishment: "American Legion Federal Post #19"
-  Address: "1502 Madison Ave., 21217"
-  Closure reason: "Operating beyond the scope of the license"
-  Closure date: "12/11/2026"
-  Date approved to re-open: "12/11/2026"
-
-- id: 8
-  Establishment: "Loyola University- Newman Towers"
-  Address: "4501 N. Charles St., 21210"
-  Closure reason: "Fire"
-  Closure date: "12/11/2026"
-  Date approved to re-open: "12/13/2026"
-
-- id: 9
-  Establishment: "Azteca Sportsbar"
-  Address: "1713 Eastern Ave., 21231"
-  Closure reason: "Operating without a valid license"
-  Closure date: "12/11/2026"
-  Date approved to re-open: "None reported yet"
-
-- id: 10
-  Establishment: "New Johnsons Lounge"
-  Address: "546 N. Pulaski St., 21223"
-  Closure reason: "Operating without a valid license, improper handwashing, general unsanitary conditions"
-  Closure date: "12/11/2026"
-  Date approved to re-open: "None reported yet"
-
-- id: 11
-  Establishment: "New York Fried Chicken"
-  Address: "1215 W. North Ave., 21217"
-  Closure reason: "Repeat violations, general unsanitary conditions"
-  Closure date: "12/8/2026"
-  Date approved to re-open: "12/16/2026"
-
-- id: 12
-  Establishment: "House of Mandi"
-  Address: "239 S. Broadway, 21231"
-  Closure reason: "Improper food handling, repeat violations, general unsanitary conditions"
-  Closure date: "12/8/2026"
-  Date approved to re-open: "12/11/2026"
-
-- id: 13
-  Establishment: "Westwood Mini Market"
-  Address: "1701 Westwood Ave., 21217"
-  Closure reason: "Operating without a valid license"
-  Closure date: "12/8/2026"
-  Date approved to re-open: "None reported yet"
-
-- id: 14
-  Establishment: "Broadway Hotpot"
-  Address: "709 S. Broadway, 21231"
-  Closure reason: "Improper cold holding, repeat violations"
-  Closure date: "12/8/2026"
-  Date approved to re-open: "12/10/2026"
