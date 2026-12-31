@@ -38,7 +38,7 @@
 # Mode: recent (days=14)
 
 - id: 1
-  Establishment: "Pluto's Book Store LLC"
+  Establishment: "Pluto's Book Store"
   Address: "1037 Light St., 21230"
   Closure reason: "Operating without a valid license"
   Closure date: "12/29/2026"
